@@ -1,4 +1,4 @@
-# discodX-NestJs-Full-Stack
+# discordX-NestJs-Full-Stack
 
 **DiscordX** is a production-oriented, Discord-inspired real-time communication platform built as a unified monorepo with a **Next.js 15 (App Router)** frontend and a **NestJS 11 Modular Monolith** backend powered by **PostgreSQL + Prisma ORM** and **Socket.IO**.
 
