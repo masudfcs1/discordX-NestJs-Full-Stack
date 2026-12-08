@@ -1,0 +1,20 @@
+{
+  "name": "discordx-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DiscordX Full-Stack Monorepo (Next.js Frontend + NestJS Backend)",
+  "scripts": {
+    "install:all": "npm --prefix Backend-NestJS install && npm --prefix Frontend install",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "npm --prefix Backend-NestJS run build",
+    "build:frontend": "npm --prefix Frontend run build",
+    "dev": "sh -c 'trap \"kill 0\" EXIT; npm --prefix Backend-NestJS run start:dev & npm --prefix Frontend run dev & wait'",
+    "start": "sh -c 'trap \"kill 0\" EXIT; npm --prefix Backend-NestJS run start:prod & npm --prefix Frontend run start & wait'",
+    "typecheck": "npm --prefix Backend-NestJS run typecheck && npm --prefix Frontend run typecheck",
+    "lint": "npm --prefix Backend-NestJS run lint && npm --prefix Frontend run lint",
+    "test": "npm --prefix Backend-NestJS test",
+    "prisma:generate": "npm --prefix Backend-NestJS run prisma:generate",
+    "prisma:migrate": "npm --prefix Backend-NestJS run prisma:migrate:deploy",
+    "prisma:seed": "npm --prefix Backend-NestJS run prisma:seed"
+  }
+}
