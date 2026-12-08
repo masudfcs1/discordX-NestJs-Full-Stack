@@ -1,5 +1,14 @@
 # discordX-NestJs-Full-Stack
 
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org/)
+[![NestJS](https://img.shields.io/badge/NestJS-11-E0234E?logo=nestjs)](https://nestjs.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)](https://www.typescriptlang.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?logo=postgresql)](https://www.postgresql.org/)
+[![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma)](https://www.prisma.io/)
+[![Socket.IO](https://img.shields.io/badge/Socket.IO-Realtime-010101?logo=socket.io)](https://socket.io/)
+[![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-RTK_Query-764ABC?logo=redux)](https://redux-toolkit.js.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss)](https://tailwindcss.com/)
+
 **DiscordX** is a production-oriented, Discord-inspired real-time communication platform built as a unified monorepo with a **Next.js 15 (App Router)** frontend and a **NestJS 11 Modular Monolith** backend powered by **PostgreSQL + Prisma ORM** and **Socket.IO**.
 
 ---
@@ -115,3 +124,9 @@ npm test            # Runs Backend-NestJS Jest unit test suite (12 suites, 44 te
 | Live REST & WebSocket QA | **PASS** | 29/29 live HTTP & Socket.IO checks verified against PostgreSQL |
 
 See the full QA report at [docs/qa/VERIFICATION-REPORT.md](docs/qa/VERIFICATION-REPORT.md).
+
+---
+
+## Tags & Topics
+
+`discord-clone` · `nextjs` · `nestjs` · `typescript` · `postgresql` · `prisma` · `socketio` · `realtime-chat` · `redux-toolkit` · `rtk-query` · `tailwindcss` · `modular-monolith` · `rbac` · `jwt-authentication` · `webrtc` · `livekit` · `monorepo` · `full-stack`
